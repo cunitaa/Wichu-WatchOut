@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=GameoverWorld
+comment1.params=finalScore
+comment1.target=GameoverWorld(int)
+comment2.params=
+comment2.target=void\ drawGradientBackground()
+numComments=3
